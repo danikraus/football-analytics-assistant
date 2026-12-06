@@ -1,0 +1,9 @@
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+epl.db*
+rag_docs/
+*.csv
+!sample_player_stats.csv

@@ -1,0 +1,6 @@
+pandas>=2.2,<4
+numpy>=1.26,<3
+openai>=1.30,<4
+faiss-cpu>=1.8,<2
+gradio>=5,<7
+notebook>=7,<8
