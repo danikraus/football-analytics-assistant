@@ -7,3 +7,4 @@ epl.db*
 rag_docs/
 *.csv
 !sample_player_stats.csv
+!premier_league_player_stats_2024_25.csv
